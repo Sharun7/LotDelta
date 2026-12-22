@@ -1,0 +1,19 @@
+modules:
+  jira:issuePanel:
+    - key: lotdelta-panel
+      resource: main
+      render: native
+      title: LotDelta
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:jira-work
+app:
+  runtime:
+    name: nodejs26.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/b010e337-c371-4690-a39d-e1f25a4e5e12
