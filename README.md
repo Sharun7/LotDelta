@@ -51,4 +51,4 @@ Use only synthetic data. Current means the recorded check follows the latest mov
 
 ![Event eight showing East recheck, South missing and West current](docs/LotDelta.png)
 
-[Event six with two current checks](docs/Event-06.png) · [Unknown distribution and a later receipt](docs/Unmapped-lot.png) · [Privacy policy](docs/Privacy.md) · [Terms of service](docs/Terms.md)
+[Event seven after the East return](docs/Event-07.png) · [Unknown distribution and a later receipt](docs/Unmapped-lot.png) · [Privacy policy](docs/Privacy.md) · [Terms of service](docs/Terms.md)
